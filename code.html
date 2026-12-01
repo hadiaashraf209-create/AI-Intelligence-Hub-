@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Code Assistant | AI Intelligence Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">AI Intelligence Hub.</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html">AI Tools</a>
+            <a href="chat.html">AI Chat</a>
+        </div>
+    </nav>
+
+    <main class="writing-page">
+
+        <div class="writing-heading">
+            <span class="eyebrow">✦ YOUR SMART CODING SPACE</span>
+            <h1>AI Code <span>Assistant.</span></h1>
+            <p>Write, understand, debug and improve your code with AI.</p>
+        </div>
+
+        <section class="writing-container">
+
+            <label for="codeAction">What do you want AI to do?</label>
+            <select id="codeAction">
+                <option value="Generate code">Generate Code</option>
+                <option value="Explain code">Explain Code</option>
+                <option value="Debug code and find errors">Debug Code</option>
+                <option value="Improve and optimize code">Improve Code</option>
+            </select>
+
+            <label for="programmingLanguage">Programming Language</label>
+            <select id="programmingLanguage">
+                <option value="Python">Python</option>
+                <option value="JavaScript">JavaScript</option>
+                <option value="HTML">HTML</option>
+                <option value="CSS">CSS</option>
+                <option value="Java">Java</option>
+                <option value="C++">C++</option>
+            </select>
+
+            <label for="codePrompt">Describe your task or paste your code</label>
+            <textarea id="codePrompt" placeholder="Write your coding task or paste your code here..."></textarea>
+
+            <button id="codeGenerateBtn">Run AI Assistant ↗</button>
+
+            <div class="writing-result">
+                <h3>✦ AI Code Result</h3>
+                <pre id="codeOutput">Your AI coding result will appear here...</pre>
+                <button id="copyCodeBtn">Copy Code</button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="code.js"></script>
+</body>
+</html>

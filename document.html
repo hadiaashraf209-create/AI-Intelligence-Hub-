@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Analyzer | AI Intelligence Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">AI Intelligence Hub.</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html">AI Tools</a>
+            <a href="chat.html">AI Chat</a>
+        </div>
+    </nav>
+
+    <main class="writing-page">
+
+        <div class="writing-heading">
+            <span class="eyebrow">✦ YOUR DOCUMENT INTELLIGENCE</span>
+            <h1>Document <span>Analyzer.</span></h1>
+            <p>Upload your document and let AI understand it for you.</p>
+        </div>
+
+        <section class="writing-container">
+
+            <label for="documentFile">Upload Your Document</label>
+            <
+               <input
+    type="file"
+    id="documentFile"
+    accept=".txt,.md,.csv,.json,.html,.pdf,.docx"
+>
+            >
+
+            <div id="fileInfo">No document selected.</div>
+
+            <label for="documentTask">What do you want AI to do?</label>
+            <select id="documentTask">
+                <option value="Summarize this document">Summarize Document</option>
+                <option value="Explain this document in simple words">Explain Document</option>
+                <option value="Extract important points from this document">Extract Key Points</option>
+                <option value="Create questions and answers from this document">Generate Questions & Answers</option>
+                <option value="Analyze this document and provide insights">Analyze Document</option>
+            </select>
+
+            <button id="analyzeBtn">Analyze with AI ↗</button>
+
+            <div class="writing-result">
+                <h3>✦ Analysis Result</h3>
+                <div id="documentOutput">Your document analysis will appear here...</div>
+                <button id="copyDocumentBtn">Copy Result</button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.8.0/mammoth.browser.min.js"></script>
+<script src="document.js"></script>
+</body>
+</html>

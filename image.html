@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Image Studio | AI Intelligence Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">AI Intelligence Hub.</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html">AI Tools</a>
+            <a href="chat.html">AI Chat</a>
+        </div>
+    </nav>
+
+    <main class="writing-page">
+
+        <div class="writing-heading">
+            <span class="eyebrow">✦ YOUR CREATIVE IMAGE SPACE</span>
+            <h1>AI Image <span>Studio.</span></h1>
+            <p>Turn your imagination into beautiful visual ideas.</p>
+        </div>
+
+        <section class="writing-container">
+
+            <label for="imagePrompt">Describe the image you want</label>
+            <textarea
+                id="imagePrompt"
+                placeholder="Example: A beautiful futuristic city at sunset, cinematic lighting..."
+            ></textarea>
+
+            <label for="imageStyle">Choose Image Style</label>
+            <select id="imageStyle">
+                <option value="Realistic photography">Realistic</option>
+                <option value="Digital art">Digital Art</option>
+                <option value="Anime illustration">Anime</option>
+                <option value="3D render">3D Render</option>
+                <option value="Watercolor painting">Watercolor</option>
+                <option value="Minimalist illustration">Minimalist</option>
+            </select>
+
+            <button id="generateImageBtn">Generate Image ↗</button>
+
+            <div class="writing-result">
+                <h3>✦ Your Image</h3>
+                <div id="imageOutput">
+                    Your generated image will appear here.
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="image.js"></script>
+</body>
+</html>
+
+

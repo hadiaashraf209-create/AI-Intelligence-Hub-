@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chat Assistant | Intelligence Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">A</span>
+            INTELLIGENCE HUB
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="index.html#tools">AI Tools</a>
+        </nav>
+
+        <button class="nav-button" onclick="location.href='index.html'">
+            Back to Hub ↗
+        </button>
+    </header>
+
+    
+<main class="chat-page">
+
+    <div class="chat-heading">
+        <span class="eyebrow">✦ YOUR INTELLIGENT SPACE</span>
+        <h1>AI Chat <span>Assistant.</span></h1>
+        <p>Ask questions. Explore ideas. Think beyond limits.</p>
+    </div>
+
+    <div class="chat-workspace">
+
+        <aside class="chat-history-panel">
+            <h3>Chat History</h3>
+            <button id="newChatBtn" class="history-action">+ New Chat</button>
+            <div id="chatHistoryList"></div>
+            <button id="clearChatBtn" class="clear-action">Clear Current Chat</button>
+        </aside>
+
+        <section class="chat-container">
+
+            <div class="chat-top">
+                <div>
+                    <strong>✦ Intelligence Assistant</strong>
+                    <small>Powered by Gemma 3:4b</small>
+                </div>
+                <span class="online-status">● AI Active</span>
+            </div>
+
+            <div class="chat-messages" id="chatMessages"></div>
+
+            <form class="chat-input-area" id="chatForm">
+                <input
+                    type="text"
+                    id="userInput"
+                    placeholder="Ask me anything..."
+                    autocomplete="off"
+                    required
+                >
+                <button type="submit">Send ↗</button>
+            </form>
+
+            <p class="chat-disclaimer">
+                ✦ Powered by Gemma AI · Your intelligent workspace
+            </p>
+
+        </section>
+
+    </div>
+
+</main>
+
+    <script src="chat.js"></script>
+
+</body>
+</html>

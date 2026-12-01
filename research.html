@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Research Assistant | Intelligence Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">A</span>
+            INTELLIGENCE HUB
+        </a>
+        <a href="index.html">Home</a>
+    </header>
+
+    <main class="tool-page">
+
+        <div class="research-heading">
+            <span class="eyebrow">✦ KNOWLEDGE & DISCOVERY</span>
+            <h1>AI Research Assistant</h1>
+            <p>Turn questions into knowledge with intelligent research.</p>
+        </div>
+
+        <section class="research-workspace">
+
+            <label for="researchPrompt">Your Research Topic</label>
+
+            <textarea
+                id="researchPrompt"
+                placeholder="What would you like to research today?"
+            ></textarea>
+
+            <label for="researchType">Choose Research Type</label>
+
+            <select id="researchType">
+                <option value="Detailed Research">Detailed Research</option>
+                <option value="Simple Explanation">Simple Explanation</option>
+                <option value="Key Points">Key Points</option>
+                <option value="Research Outline">Research Outline</option>
+            </select>
+
+            <button id="researchBtn">Start Research ↗</button>
+
+            <div class="research-result">
+                <h2>Research Results</h2>
+                <div id="researchOutput">
+                    Your research results will appear here.
+                </div>
+
+                <button id="copyResearchBtn" type="button" disabled>
+                    Copy Research
+                </button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="research.js"></script>
+</body>
+</html>
